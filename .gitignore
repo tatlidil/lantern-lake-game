@@ -1,0 +1,25 @@
+# Godot
+.godot/
+*.translation
+# Exports, captures, previews and logs: generate with tools/build_web.sh / tools/capture.sh
+build/
+# Local engine + export templates (large; see docs/development.md)
+tools/Godot.app/
+tools/templates/
+# Node / tooling
+node_modules/
+dist/
+# Secrets and signing material
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.keystore
+*.jks
+# OS / editor
+.DS_Store
+.claude/
+*.tmp
